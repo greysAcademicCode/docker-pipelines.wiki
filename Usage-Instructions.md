@@ -10,7 +10,7 @@ docker run hello-world
 ```
 1. __Get the support files__  
 This includes some large-ish genome index files for mm9 and hg19.  
-  - Download them from here: http://marba.stanford.edu/ATAC_support_files.zip (this is nearly 10GB)  
+  - Download them from here: http://marba.stanford.edu/ATAC_support_files.zip (this is ~10GB)  
   - Then extract this zip archive somewhere on your computer. Inside you should see a few folders and a script called `runATACPipeline.sh`
 1. __Get the latest Docker image__  
 In your terminal, run:
