@@ -6,7 +6,7 @@ Follow these instructions to run the ATAC-seq QC analysis pipeline on your own d
   ```
 docker run hello-world
 ```
-1. __Clone this repository to your computer__
+1. __Clone this repository to your computer__  
 In your command terminal, run:
 
   ```
