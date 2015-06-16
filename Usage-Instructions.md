@@ -6,13 +6,23 @@ Follow these instructions to run the ATAC-seq QC analysis pipeline on your own d
   ```
 docker run hello-world
 ```
-1. __Get the support files__  
-This includes some large-ish genome index files for mm10, mm9, hg19 and hg38.  
-  1. Download them from [here](https://googledrive.com/host/0B6SEJBJh9kL3fjczdGxwSzRYY1pKVXoydUdmSlBITTh6emxRY3FtRnpDaVBIcGFsUm51X1E/ATAC_support_files.zip) or [here](http://orcan.stanford.edu/pub/ATAC_support_files.zip) Warning: this is a ~13GB download
-    - Alternatively, you can skip this large support file archive download by cloning this repo and then running miscScripts/makeBT2Index.sh
-      - You must have bowtie2-build in your `PATH` and working
-      - By the way, there's no free lunch here, running this command will download a large amount of data from the UCSC Encode project and spend a bunch of CPU time crunching it into bt2 index files  
-  1. Then extract this zip archive somewhere on your computer. Inside you should see a few folders and a file called `README.md`
+1. __Clone this repository to your computer__
+In your command terminal, run:
+
+  ```
+git clone https://github.com/greysAcademicCode/docker-pipelines.git
+```
+If you don't already have git installed, you can download it [from here](http://git-scm.com/downloads) and install it.  
+As an alternative to installing git and running `git clone`, you can download a .zip archive of this repository [from here](https://github.com/greysAcademicCode/docker-pipelines/archive/master.zip) and extract it somewhere on your computer.  
+You'll now have a `docker-pipelines` folder on your computer. You should see a few files and folders in there including `README.md`.
+1. __Get the bowtie2 indices__  
+In your command terminal, in the `docker-pipelines` directory run:
+
+  ```
+bash miscScripts/getBT2Index.sh
+```
+This will download ~15GB of bowtie2 index files for mm10, mm9, hg19 and hg38 and only needs to be done once.  
+    - Alternatively, you can trade this large download for another large download and a bunch of CPU time if you want to re-build the indices yourself by running `miscScripts/makeBT2Index.sh`. This requires that you have bowtie2-build in your `PATH`.
 1. __Get the latest Docker image__  
 In your command terminal, run:
 
