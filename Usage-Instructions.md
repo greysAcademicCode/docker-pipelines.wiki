@@ -15,7 +15,7 @@ In your command terminal, run:
 git clone https://github.com/greysAcademicCode/docker-pipelines.git
 ```
   - Later on, if changes are made to this repository, you can update the files on your computer by running `docker pull` in your `docker-pipelines` folder.
-  - If you don't already have git installed, you can download it [from here](http://git-scm.com/downloads) and install it. Windows users should have installed it by ticking the option to install MSYS-git when installing Boot2Docker.  
+  - If you don't already have git installed, you can download it [from here](http://git-scm.com/downloads) and install it. (Windows users should have installed it by ticking the option to install MSYS-git when installing Boot2Docker.) 
     - As an alternative to installing git and running `git clone`, you can download a .zip archive of this repository [from here](https://github.com/greysAcademicCode/docker-pipelines/archive/master.zip) and extract it somewhere on your computer.  
 You'll now have a `docker-pipelines` folder on your computer. You should see a few files and folders in there including `README.md`.
 1. __Get the bowtie2 indices__  
