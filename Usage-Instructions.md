@@ -1,4 +1,4 @@
-Follow these instructions to run the ATAC-seq QC analysis pipeline on your own data on your own computer. Note for Windows users: wherever these instructions say to run a command in your "command terminal" run that command in your Boot2Docker terminal.
+Follow these instructions to run the ATAC-seq QC analysis pipeline on your own data on your own computer. Note for Windows users: wherever these instructions say to run a command in your "command terminal" run that command in your Boot2Docker terminal (which appears when you run the "Boot2Docker Start" program).
 
 1. __Install docker__  
   1. Carefully follow all the instructions here for your operating system: https://docs.docker.com/installation/
