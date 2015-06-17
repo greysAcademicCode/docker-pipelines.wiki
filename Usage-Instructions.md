@@ -19,9 +19,10 @@ git clone https://github.com/greysAcademicCode/docker-pipelines.git
     - As an alternative to installing git and running `git clone`, you can download a .zip archive of this repository [from here](https://github.com/greysAcademicCode/docker-pipelines/archive/master.zip) and extract it somewhere on your computer.  
 You'll now have a `docker-pipelines` folder on your computer. You should see a few files and folders in there including `README.md`.
 1. __Get the bowtie2 indices__  
-In your command terminal, in the `docker-pipelines` directory, run:
+In your command terminal run:
 
   ```
+cd docker-pipelines
 bash miscScripts/getBT2Index.sh
 ```
 This will download ~15GB of bowtie2 index files for mm10, mm9, hg19 and hg38 and only needs to be done once.  
