@@ -1,7 +1,8 @@
-Follow these instructions to run the ATAC-seq QC analysis pipeline on your own data on your own computer.
+Follow these instructions to run the ATAC-seq QC analysis pipeline on your own data on your own computer. Note for Windows users: wherever these instructions say to run a command in your "command terminal" run that command in your Boot2Docker terminal.
 
 1. __Install docker__  
-  1. Carefully follow all the instructions here for your operating system: https://docs.docker.com/installation/  
+  1. Carefully follow all the instructions here for your operating system: https://docs.docker.com/installation/
+    - For Windows: Check the option to install MSYS-git in the Boot2Docker installer 
   1. Do not move on from this step until you can run the following in your command terminal with no errors:
     
     ```
@@ -14,7 +15,7 @@ In your command terminal, run:
 git clone https://github.com/greysAcademicCode/docker-pipelines.git
 ```
   - Later on, if changes are made to this repository, you can update the files on your computer by running `docker pull` in your `docker-pipelines` folder.
-  - If you don't already have git installed, you can download it [from here](http://git-scm.com/downloads) and install it.  
+  - If you don't already have git installed, you can download it [from here](http://git-scm.com/downloads) and install it. Windows users should have installed it by ticking the option to install MSYS-git when installing Boot2Docker.  
     - As an alternative to installing git and running `git clone`, you can download a .zip archive of this repository [from here](https://github.com/greysAcademicCode/docker-pipelines/archive/master.zip) and extract it somewhere on your computer.  
 You'll now have a `docker-pipelines` folder on your computer. You should see a few files and folders in there including `README.md`.
 1. __Get the bowtie2 indices__  
@@ -37,16 +38,10 @@ If you get errors here, note the following: Access to this container is restrict
   - Sign in as your user on the command line by running `docker login`
     - This login is remembered for the future so it must be done only once per computer you with to authorize
 1. __(Optional) Test the pipeline__  
-In your terminal, make sure you're in the directory where you extracted ATAC_support_files.zip above and
-  - for Linux or OSX run:
+In your terminal, make sure you're in the directory where you extracted ATAC_support_files.zip above and run:
 
     ```
 bash runATACPipeline.sh
-```
- - for Windows run:
-
-    ```
-[not supported yet, work in progress]
 ```
 This will run the pipeline on some (very small) mouse and human example data I've included in the support file package. After waiting a bit, the result files should appear in a newly created folder called `ATACPipeOutput`. __All__ of the pipeline analysis files will end up here. Look for the summary report in a file that ends with `report.pdf`  
 1. __Analyze your data__  
@@ -56,16 +51,9 @@ When you extracted ATAC_support_files.zip above, a folder called `inputData` was
   > inputData/mouse/trialA/billyTheMouse_R1_brain.fastq.gz  
   > inputData/mouse/trialA/billyTheMouse_R2_brain.fastq.gz  
 
-Then you simply run the wrapper script
-  - for Linux or OSX:
+Then you simply run the wrapper script:
 
   ```
 bash runATACPipeline.sh
-```
-
-  - for Windows:
-
-  ```
-[not supported yet, work in progress]
 ```
 and *all* of the data (for both mouse and human) you put into `inputData` will be processed sequentially with outputs appearing in `ATACPipeOutput` for each data folder you added. Look for the QC report files ending in `report.pdf` in a newly created folder called `ATACPipeOutput/reports`.
