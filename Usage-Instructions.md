@@ -40,7 +40,7 @@ If you get errors here, note the following: Access to this container is restrict
   - Sign in as your user on the command line by running `docker login`
     - This login is remembered for the future so it must be done only once per computer you with to authorize
 1. __(Optional) Test the pipeline__  
-In your terminal, make sure you're in the directory where you extracted ATAC_support_files.zip above and run:
+In your terminal, make sure you're in the docker-pipelines directory from above and run:
 
     ```
 bash runATACPipeline.sh
@@ -48,7 +48,7 @@ bash runATACPipeline.sh
 This will run the pipeline on some (very small) mouse and human example data I've included in the support file package. After waiting a bit, the result files should appear in a newly created folder called `ATACPipeOutput`. __All__ of the pipeline analysis files will end up here. Look for the summary report in a file that ends with `report.pdf`  
 1. __Analyze your data__  
 If the above test worked out alright, you're ready to do the analysis on your own fastq data files. This is the same process as running the test above except that you must first name your data files in a special way and put them in the proper folder structure for the pipeline to find them:  
-When you extracted ATAC_support_files.zip above, a folder called `inputData` was created. This folder contains `mouse` and `human` subfolders which hold the data to be processed for that species. Inside the these species folders are data folders (named anything) that contain two fastq input data files. You can put as many data folders you like into the species folders, they will all be processed. Each of the two fastq files you put into the data folders _must uniquely_ match the naming patterns `*R1*fastq*` and `*R2*fastq*`. So an example would be putting your two fastq input data files in a folder structure like this:  
+In the docker-pipelines directory from above, a folder called `inputData` was created when you cloned the repo. This folder contains `mouse` and `human` subfolders which hold the data to be processed for that species. Inside the these species folders are data folders (named anything) that contain two fastq input data files. You can put as many data folders you like into the species folders, they will all be processed. Each of the two fastq files you put into the data folders _must uniquely_ match the naming patterns `*R1*fastq*` and `*R2*fastq*`. So an example would be putting your two fastq input data files in a folder structure like this:  
 
   > inputData/mouse/trialA/billyTheMouse_R1_brain.fastq.gz  
   > inputData/mouse/trialA/billyTheMouse_R2_brain.fastq.gz  
