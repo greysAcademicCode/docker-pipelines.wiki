@@ -1,0 +1,3 @@
+The majority of the pipeline's code is inside the docker container. There is also an important wrapper script [located here](https://github.com/greysAcademicCode/docker-pipelines/blob/master/runATACPipeline.sh) that calls the pipeline from inside the docker container.
+
+The pipeline code that is inside the container is stored in a private GitHub repository. Email grey@christoforo.net to request a copy.
