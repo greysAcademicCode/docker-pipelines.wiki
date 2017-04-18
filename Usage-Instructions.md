@@ -26,7 +26,7 @@ cd docker-pipelines
 bash miscScripts/getBT2Index.sh
 ```
 
-  This will download ~15GB of bowtie2 index files for mm10, mm9, hg19 and hg38 and only needs to be done once (maybe this link is dead now).  
+  This will download ~15GB of bowtie2 index files for mm10, mm9, hg19 and hg38 and only needs to be done once.  
   - Alternatively, you can trade this large download for another large download and a bunch of CPU time if you want to re-build the indices yourself by running `miscScripts/makeBT2Index.sh`. This requires that you have bowtie2-build in your `PATH` and optionally `udr` if you want super fast downloads, if you don't want to bother with getting `udr`, then edit that script so that `SUPER_FAST_DOWNLOAD=false`.
 
 4. __Get the latest Docker image__  
