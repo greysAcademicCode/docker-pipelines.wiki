@@ -25,6 +25,8 @@ You'll now have a `docker-pipelines` folder on your computer. You should see a f
 cd docker-pipelines
 bash miscScripts/getBT2Index.sh
 ```
+  *Note for Windows users*: You'll need python installed for this to work; for that you could install [Anaconda](https://www.continuum.io/downloads).
+
   This will download ~15GB of bowtie2 index files for mm10, mm9, hg19 and hg38 and only needs to be done once (maybe this link is dead now).  
   - Alternatively, you can trade this large download for another large download and a bunch of CPU time if you want to re-build the indices yourself by running `miscScripts/makeBT2Index.sh`. This requires that you have bowtie2-build in your `PATH` and optionally `udr` if you want super fast downloads, if you don't want to bother with getting `udr`, then edit that script so that `SUPER_FAST_DOWNLOAD=false`.
 
