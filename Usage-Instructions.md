@@ -3,7 +3,6 @@ Follow these instructions to run the ATAC-seq QC analysis pipeline on your own d
 
 1. __Install docker__  
   - Carefully follow all the instructions here for your operating system: https://docs.docker.com/installation/
-    - For Windows: Check the option to install MSYS-git in the Boot2Docker installer 
   - Do not move on from this step until you can run the following in your command terminal with no errors:
 ```
 docker run hello-world
@@ -14,9 +13,7 @@ docker run hello-world
   ```
 git clone https://github.com/greysAcademicCode/docker-pipelines.git
 ```
-  - Later on, if changes are made to this repository, you can update the files on your computer by running `docker pull` in your `docker-pipelines` folder.
-  - If you don't already have git installed, you can download it [from here](http://git-scm.com/downloads) and install it. (Windows users should have installed it by ticking the option to install MSYS-git when installing Boot2Docker.) 
-    - As an alternative to installing git and running `git clone`, you can download a .zip archive of this repository [from here](https://github.com/greysAcademicCode/docker-pipelines/archive/master.zip) and extract it somewhere on your computer.  
+  - Later on, if changes are made to this repository, you can update the files on your computer by running `docker pull` in your `docker-pipelines` folder. 
 You'll now have a `docker-pipelines` folder on your computer. You should see a few files and folders in there including `README.md`.
 3. __Get the bowtie2 indices__  
   In your command terminal run:
