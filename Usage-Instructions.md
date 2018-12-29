@@ -35,7 +35,7 @@ docker pull greyson/pipelines
   - [Create a docker user account](https://hub.docker.com/account/signup/)
   - Email grey@christoforo.net a message containing your docker user name and that you'd like access to `greyson/pipelines`
   - Sign in as your user on the command line by running `docker login`
-    - This login is remembered for the future so it must be done only once per computer you with to authorize
+    - This login is remembered for the future so it must be done only once per computer you wish to authorize
 
 5. __(Optional) Test the pipeline__  
 In your terminal, make sure you're in the docker-pipelines directory from above and run:
