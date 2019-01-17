@@ -3,7 +3,7 @@ Follow these instructions to run the ATAC-seq QC analysis pipeline on your own d
 
 1. __Install docker__  
   - Carefully follow all the instructions here for your operating system: https://docs.docker.com/installation/
-  - Do not move on from this step until you can run the following in your command terminal with no errors:
+  - **Do not proceed past this step until you have verified that docker is working for you.** To test if docker works run the following command in your terminal. Continue to the next step only if the following command completes without any errors:
 ```
 docker run hello-world
 ```
