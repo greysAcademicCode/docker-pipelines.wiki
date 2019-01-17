@@ -1,7 +1,7 @@
 Follow these instructions to run the ATAC-seq QC analysis pipeline on your own data on your own computer.  
 *Note for Windows users*: Install [git for windows](https://git-scm.com/download/win) and wherever these instructions say to run a command in your "command terminal" run that command in your "Git Bash" shell.
 
-1. __Install docker__  
+1. __Install docker and/or verify that it's working__  
   - Carefully follow all the instructions here for your operating system: https://docs.docker.com/installation/
   - **Do not proceed past this step until you have verified that docker is working for you.** To test if docker works run the following command in your terminal. Continue to the next step only if the following command completes without any errors:
 ```
